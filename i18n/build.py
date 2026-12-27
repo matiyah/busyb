@@ -23,9 +23,11 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "i18n"))
+sys.path[:0] = [str(ROOT / "i18n"), str(ROOT / "pages")]
 import en  # noqa: E402
 import support_tr  # noqa: E402
+import tr  # noqa: E402  (pages/tr)
+from content import STAGE  # noqa: E402  (pages/content.py)
 
 SITE = "https://busybplanner.com"
 
@@ -156,13 +158,31 @@ def translate(src, strings, folder):
     return src
 
 
+def help_links(src, folder, kind):
+    """Translate the <!--HELP-LINKS--> block: the links to help/ and whats-new/, which
+    pages/build.py makes in every language. The words are in pages/tr/<folder>.txt."""
+    t = tr.Table(folder)
+    if kind == "home":
+        block = f'<a href="help/">{t("Help")}</a>'
+        if STAGE == "full":
+            block += f'\n    <a href="whats-new/">{t("What\'s New")}</a>'
+    else:
+        block = f"<p>{t(tr.SUPPORT_LINE if STAGE == "full" else tr.SUPPORT_LINE_BASIC)}</p>\n\n"
+    src, n = re.subn(r"<!--HELP-LINKS-->.*?<!--/HELP-LINKS-->",
+                     lambda m: f"<!--HELP-LINKS-->{block}<!--/HELP-LINKS-->", src, flags=re.S)
+    if n != 1:
+        raise SystemExit(f"[{folder}] expected one HELP-LINKS block on the {kind} page, found {n}")
+    return src
+
+
 def localize(src, folder, html_lang, og_locale, cc, badge):
     s = src
     s = s.replace('<html lang="en">', f'<html lang="{html_lang}">', 1)
     s = s.replace('<link rel="canonical" href="https://busybplanner.com/">', f'<link rel="canonical" href="{url(folder)}">', 1)
     s = s.replace('<meta property="og:url" content="https://busybplanner.com/">',
                   f'<meta property="og:url" content="{url(folder)}">\n<meta property="og:locale" content="{og_locale}">', 1)
-    s = s.replace('href="icon.png"', 'href="../icon.png"')
+    s = help_links(s, folder, "home")
+    s = s.replace('href="icon.png"', 'href="../icon.png"').replace('src="icon.png"', 'src="../icon.png"')
     s = s.replace('src="img/', f'src="../img/{folder}/')
     s = s.replace('href="privacy.html"', 'href="../privacy.html"')   # privacy is English only for now
     s = s.replace("apps.apple.com/us/app/", f"apps.apple.com/{cc}/app/").replace("ct=website&", f"ct=website_{folder}&")
@@ -185,6 +205,7 @@ def build_support(folder, html_lang):
         src = src.replace(pat, rep)
     for i, t in enumerate(strings):
         src = src.replace(f"\x00{i}\x00", t)
+    src = help_links(src, folder, "support")
     src = src.replace('<html lang="en">', f'<html lang="{html_lang}">', 1)
     src = src.replace('href="privacy.html"', 'href="../privacy.html"')
     src = refresh_menu(src, folder, "support.html")
@@ -195,9 +216,11 @@ def build_support(folder, html_lang):
 def main():
     path = ROOT / "index.html"
     src = ensure_menu(ensure_markers(path.read_text(encoding="utf-8")))
+    src = help_links(src, "", "home")
     path.write_text(refresh_menu(refresh_markers(src, ""), "", ""), encoding="utf-8")
     spath = ROOT / "support.html"
     ssrc = ensure_menu(spath.read_text(encoding="utf-8"))
+    ssrc = help_links(ssrc, "", "support")
     spath.write_text(refresh_menu(ssrc, "", "support.html"), encoding="utf-8")
     for folder, html_lang, og_locale, cc, badge, module, _ in LANGS:
         if not folder:

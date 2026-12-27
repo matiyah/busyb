@@ -1,0 +1,20 @@
+# Busy B Planner
+
+> A to-do list and planner app for iPhone, iPad and Mac. Tasks sync privately through iCloud, with no account to make. In the app and on the home screen it is called Busy B.
+
+Busy B for Android is a separate app and works differently. The help pages below are for iPhone, iPad and Mac.
+
+## Help
+
+- [Help](https://busybplanner.com/help/): Get started with Busy B, and fix common problems on iPhone, iPad and Mac.
+
+## About
+
+- [Home](https://busybplanner.com/): What the app does, with screenshots.
+- [Support](https://busybplanner.com/support.html): Common questions, and how to reach a person.
+- [Privacy Policy](https://busybplanner.com/privacy.html)
+- [App Store](https://apps.apple.com/us/app/busy-b-planner/id6768819696?pt=128884855&ct=website_llms&mt=8)
+
+## Other languages
+
+The same pages are in these languages, under these folders: English (UK) (/en-gb/), Français (/fr/), Deutsch (/de/), Español (España) (/es/), Español (México) (/es-mx/), Italiano (/it/), Nederlands (/nl/), Português (Brasil) (/pt-br/).

@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /pages/
+Disallow: /i18n/
+
+Sitemap: https://busybplanner.com/sitemap.xml

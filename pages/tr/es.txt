@@ -1,0 +1,773 @@
+How to import Apple Reminders into Busy B
+Cómo importar los recordatorios de Apple en Busy B
+
+Turn your Apple Reminders lists into tasks and categories.
+Convierte tus listas de Recordatorios en tareas y categorías.
+
+Free
+Gratis
+
+How to import your calendar into Busy B
+Cómo importar tu calendario en Busy B
+
+Bring your appointments in as tasks, with their dates and times.
+Trae tus citas como tareas, con sus fechas y horas.
+
+How to use the Calendar in Busy B
+Cómo usar el Calendario en Busy B
+
+See your day or week hour by hour, and drag tasks to move them.
+Ve tu día o tu semana hora a hora y arrastra las tareas para moverlas.
+
+How to mark tasks Urgent or Important
+Cómo marcar tareas como Urgente o Importante
+
+Mark what can't wait, what matters most, or both.
+Marca lo que no puede esperar, lo que más importa o ambas cosas.
+
+How to add tasks by voice or Siri
+Cómo añadir tareas con la voz o con Siri
+
+Say a task out loud, in the app or through Siri.
+Di una tarea en voz alta, en la app o con Siri.
+
+Mic: Busy B Pro · Siri: free
+Micrófono: Busy B Pro · Siri: gratis
+
+How reminders and notifications work
+Cómo funcionan los recordatorios y las notificaciones
+
+When Busy B reminds you, and what to check if it doesn't.
+Cuándo te avisa Busy B y qué comprobar si no lo hace.
+
+How to fix sync and get tasks back
+Cómo arreglar la sincronización y recuperar tareas
+
+Keep your devices in step, get a task back, or restore Pro.
+Mantén tus dispositivos al día, recupera una tarea o restaura Pro.
+
+Help
+Ayuda
+
+Short guides to Busy B on iPhone, iPad and Mac.
+Guías breves de Busy B para iPhone, iPad y Mac.
+
+How can we help?
+¿Cómo podemos ayudarte?
+
+Short guides to Busy B on iPhone, iPad and Mac. See <a href="../whats-new/">what's new</a> in the latest version.
+Guías breves de Busy B para iPhone, iPad y Mac. Mira <a href="../whats-new/">las novedades</a> de la última versión.
+
+Can't find it? Email <a href="mailto:support@busybplanner.com">support@busybplanner.com</a>. These guides are for iPhone, iPad and Mac. The Android app works differently.
+¿No lo encuentras? Escribe a <a href="mailto:support@busybplanner.com">support@busybplanner.com</a>. Estas guías son para iPhone, iPad y Mac. La app de Android funciona de otra manera.
+
+Main
+Principal
+
+Busy B Planner home
+Inicio de Busy B Planner
+
+What's New
+Novedades
+
+Support
+Soporte
+
+Privacy Policy
+Política de privacidad
+
+All help
+Toda la ayuda
+
+Bring your Apple Reminders in as tasks, with their dates, times and repeats. You pick the lists, and nothing changes in Reminders.
+Trae tus recordatorios de Apple como tareas, con sus fechas, horas y repeticiones. Tú eliges las listas, y en Recordatorios no cambia nada.
+
+iPhone, iPad and Mac
+iPhone, iPad y Mac
+
+Import your lists
+Importa tus listas
+
+Open <b>Settings</b> and find <b>Data</b>. On Mac, it's the Data tab.
+Abre <b>Ajustes</b> y busca <b>Datos</b>. En el Mac es la pestaña Datos.
+
+Choose <b>Import from Reminders</b>, then <b>Continue</b>.
+Elige <b>Importar desde Recordatorios</b> y luego <b>Continuar</b>.
+
+Allow access to Reminders when your device asks.
+Permite el acceso a Recordatorios cuando tu dispositivo lo pida.
+
+Tick the lists you want.
+Marca las listas que quieras.
+
+Under each list, check <b>Add to</b>. You can pick one of your categories, a new category with the list's name, or your Running list.
+Debajo de cada lista, revisa <b>Añadir a</b>. Puedes elegir una de tus categorías, una categoría nueva con el nombre de la lista o tu Lista general.
+
+Choose <b>Add tasks</b>. The button shows how many will be added.
+Elige <b>Añadir tareas</b>. El botón indica cuántas se añadirán.
+
+Changed your mind? Choose <b>Undo import</b> on the last screen. The tasks move to Recently Deleted, and any categories the import made are removed.
+¿Has cambiado de idea? Elige <b>Deshacer importación</b> en la última pantalla. Las tareas van a la Papelera, y las categorías que creó la importación se eliminan.
+
+What comes across
+Qué se importa
+
+Comes in
+Se importa
+
+Title, notes, link, due date and time, early alert, repeats, and High priority, which becomes Important.
+Título, notas, enlace, fecha y hora de vencimiento, aviso previo, repeticiones y prioridad alta, que pasa a ser Importante.
+
+Goes in the note
+Va a la nota
+
+Locations, and any extra alerts.
+Las ubicaciones y los avisos adicionales.
+
+Stays in Reminders
+Se queda en Recordatorios
+
+Flags, Urgent, tags, sections and images. Apple doesn't let other apps read these.
+Marcadores, Urgente, etiquetas, secciones e imágenes. Apple no permite que otras apps los lean.
+
+Skipped
+Se omite
+
+Reminders you've already completed.
+Los recordatorios que ya has completado.
+
+Good to know
+Conviene saber
+
+<b>It's a one-time copy, not a sync.</b> Later changes in Reminders don't show up in Busy B, and the other way round.
+<b>Es una copia única, no una sincronización.</b> Los cambios que hagas después en Recordatorios no aparecen en Busy B, ni al revés.
+
+<b>You can import again safely.</b> Reminders you've already brought in are skipped, even if you imported them on another device. If you deleted the task, it can come in again.
+<b>Puedes volver a importar sin problema.</b> Los recordatorios que ya trajiste se omiten, aunque los importaras en otro dispositivo. Si eliminaste la tarea, se puede importar de nuevo.
+
+<b>Subtasks become their own tasks.</b> Apple doesn't share which reminder they belong to.
+<b>Las subtareas se convierten en tareas independientes.</b> Apple no indica a qué recordatorio pertenecen.
+
+<b>Unusual repeats</b> that Busy B can't copy come in as a one-off task.
+<b>Las repeticiones poco habituales</b> que Busy B no puede copiar llegan como una tarea única.
+
+<b>On the free plan</b>, lists that would take you past your category limit go to your Running list instead.
+<b>En el plan gratuito</b>, las listas que te harían superar tu límite de categorías van a tu Lista general.
+
+You can bring in up to 1,000 reminders at a time.
+Puedes traer hasta 1000 recordatorios a la vez.
+
+If Busy B can't see your reminders
+Si Busy B no ve tus recordatorios
+
+Access is probably turned off.
+Lo más probable es que el acceso esté desactivado.
+
+<b>iPhone and iPad:</b> open the Settings app, find Busy B, and turn on Reminders.
+<b>iPhone y iPad:</b> abre la app Ajustes, busca Busy B y activa Recordatorios.
+
+<b>Mac:</b> open System Settings › Privacy &amp; Security › Reminders, and turn on Busy B.
+<b>Mac:</b> abre Ajustes del Sistema › Privacidad y seguridad › Recordatorios y activa Busy B.
+
+Then go back to Busy B and choose <b>Check again</b>.
+Después vuelve a Busy B y elige <b>Volver a comprobar</b>.
+
+Related guides
+Guías relacionadas
+
+Each list shows how many reminders it has, and where they will go.
+Cada lista muestra cuántos recordatorios tiene y adónde irán.
+
+The Import from Reminders screen, with three lists ticked and a category chosen for each
+La pantalla Importar desde Recordatorios, con tres listas marcadas y una categoría elegida para cada una
+
+Turn the events in your Calendar app into tasks, so you don't have to type them again. You choose the calendars and the dates.
+Convierte los eventos de tu app Calendario en tareas, para no tener que escribirlos otra vez. Tú eliges los calendarios y las fechas.
+
+Import your events
+Importa tus eventos
+
+Choose <b>Import from Calendar</b>, then <b>Continue</b>.
+Elige <b>Importar desde Calendario</b> y luego <b>Continuar</b>.
+
+Allow access to your calendar when your device asks.
+Permite el acceso a tu calendario cuando tu dispositivo lo pida.
+
+Tick the calendars you want, and set the <b>From</b> and <b>Until</b> dates.
+Marca los calendarios que quieras y ajusta las fechas <b>Desde</b> y <b>Hasta</b>.
+
+Leave <b>Include repeating events</b> on if you want them. Each one becomes a single task that repeats the same way.
+Deja <b>Incluir eventos recurrentes</b> activado si los quieres. Cada uno se convierte en una sola tarea que se repite igual.
+
+Under <b>Add to</b>, pick a category, or leave it on No category to use your Running list.
+En <b>Añadir a</b>, elige una categoría, o déjalo en Sin categoría para usar tu Lista general.
+
+Changed your mind? Choose <b>Undo import</b> on the last screen, and the tasks move to Recently Deleted.
+¿Has cambiado de idea? Elige <b>Deshacer importación</b> en la última pantalla y las tareas van a la Papelera.
+
+Google and Outlook calendars
+Calendarios de Google y Outlook
+
+Busy B reads the calendars in Apple's Calendar app. If your Google or Outlook calendar shows up there, you can import it. If it doesn't, add that account to your device first.
+Busy B lee los calendarios de la app Calendario de Apple. Si tu calendario de Google u Outlook aparece ahí, puedes importarlo. Si no, añade primero esa cuenta a tu dispositivo.
+
+<b>It's a one-time copy, not a sync.</b> If an appointment moves later, change it in Busy B too.
+<b>Es una copia única, no una sincronización.</b> Si una cita cambia después, cámbiala también en Busy B.
+
+<b>You can import again safely.</b> Events you've already brought in are skipped.
+<b>Puedes volver a importar sin problema.</b> Los eventos que ya trajiste se omiten.
+
+<b>All-day events over several days</b> become one task per day, like "Trip (day 2 of 7)". Anything longer than 31 days stays as one task on its first day.
+<b>Los eventos de varios días completos</b> se convierten en una tarea por día, como «Viaje (día 2 de 7)». Los de más de 31 días quedan como una sola tarea en el primer día.
+
+<b>One moved date in a repeating event</b> comes in as its own task, and the repeating task skips the original day.
+<b>Una fecha movida dentro de un evento recurrente</b> llega como una tarea propia, y la tarea que se repite se salta el día original.
+
+End times and time zones are kept.
+Se conservan las horas de fin y las zonas horarias.
+
+You can bring in up to 1,000 events at a time.
+Puedes traer hasta 1000 eventos a la vez.
+
+If Busy B can't see your calendars
+Si Busy B no ve tus calendarios
+
+<b>iPhone and iPad:</b> open the Settings app, find Busy B, and allow full access to Calendars.
+<b>iPhone y iPad:</b> abre la app Ajustes, busca Busy B y permite el acceso completo a Calendarios.
+
+<b>Mac:</b> open System Settings › Privacy &amp; Security › Calendars, and give Busy B full access.
+<b>Mac:</b> abre Ajustes del Sistema › Privacidad y seguridad › Calendarios y da acceso completo a Busy B.
+
+Pick the calendars, the dates, and where the tasks should go.
+Elige los calendarios, las fechas y adónde irán las tareas.
+
+The Import from Calendar screen, with calendars, dates and a category to choose
+La pantalla Importar desde Calendario, con calendarios, fechas y una categoría para elegir
+
+The Calendar shows your tasks at their times. See one day or the whole week, and drag a task to move it.
+El Calendario muestra tus tareas a su hora. Ve un día o la semana entera y arrastra una tarea para moverla.
+
+See your day or week
+Ve tu día o tu semana
+
+<b>iPhone:</b> tap <b>Calendar</b> on the home screen to see one day. Turn your phone sideways to see the week.
+<b>iPhone:</b> toca <b>Calendario</b> en la pantalla de inicio de la app para ver un día. Gira el teléfono en horizontal para ver la semana.
+
+<b>iPad:</b> choose <b>Calendar</b> in the sidebar to see the week.
+<b>iPad:</b> elige <b>Calendario</b> en la barra lateral para ver la semana.
+
+<b>Mac:</b> choose <b>Calendar</b> in the sidebar, or press <kbd>⌘4</kbd>.
+<b>Mac:</b> elige <b>Calendario</b> en la barra lateral o pulsa <kbd>⌘4</kbd>.
+
+Swipe left or right to change the day or week. On Mac, you can use the arrows. <b>Today</b> takes you back.
+Desliza a la izquierda o a la derecha para cambiar de día o de semana. En el Mac puedes usar las flechas. <b>Hoy</b> te lleva de vuelta.
+
+The Calendar on an iPhone held sideways, showing seven days side by side
+El Calendario en un iPhone en horizontal, con siete días uno al lado del otro
+
+Turn your iPhone sideways for the week.
+Gira el iPhone en horizontal para ver la semana.
+
+Move a task
+Mueve una tarea
+
+On iPhone and iPad, touch and hold a task, then drag it. On Mac, click and drag.
+En iPhone y iPad, mantén pulsada una tarea y arrástrala. En el Mac, haz clic y arrastra.
+
+<b>Drop it on a time</b> to give the task that time. It lands on the nearest 15 minutes.
+<b>Suéltala en una hora</b> para ponerle esa hora. Se ajusta a los 15 minutos más cercanos.
+
+<b>Drop it on another day</b> to move it. A task with an end time keeps its length.
+<b>Suéltala en otro día</b> para moverla. Una tarea con hora de fin conserva su duración.
+
+<b>Drop it in the all-day row</b> to take its time away.
+<b>Suéltala en la fila de todo el día</b> para quitarle la hora.
+
+<b>On iPad</b>, you can also drag in tasks that have no date yet.
+<b>En el iPad</b> también puedes arrastrar tareas que aún no tienen fecha.
+
+The Calendar on Mac, showing a week of tasks by the hour
+El Calendario en el Mac, con una semana de tareas por horas
+
+The week on Mac.
+La semana en el Mac.
+
+Change how it opens
+Cambia cómo se abre
+
+In Settings › General, <b>Calendar starts at</b> sets the hour you see first, and <b>Week starts on</b> sets the first day of the week.
+En Ajustes › General, <b>El calendario empieza a las</b> define la primera hora que ves, e <b>Inicio de la semana</b>, el primer día de la semana.
+
+Tasks with a date but no time are in the all-day row at the top.
+Las tareas con fecha pero sin hora están arriba, en la fila de todo el día.
+
+A task with a start time and no end time shows as a 30-minute block.
+Una tarea con hora de inicio y sin hora de fin aparece como un bloque de 30 minutos.
+
+Future repeats look lighter and have a ↻. They can't be dragged. To move them, change the task itself.
+Las repeticiones futuras se ven más claras y llevan un ↻. No se pueden arrastrar. Para moverlas, cambia la tarea original.
+
+The Calendar shows your Busy B tasks. To see your appointments here too, <a href="../import-from-calendar/">import them from Calendar</a>.
+El Calendario muestra tus tareas de Busy B. Para ver aquí también tus citas, <a href="../import-from-calendar/">impórtalas desde Calendario</a>.
+
+iPhone screens stay upright everywhere else in Busy B. If the week doesn't appear, check that rotation lock is off.
+En el resto de Busy B, la pantalla del iPhone se queda en vertical. Si no aparece la semana, comprueba que el bloqueo de rotación esté desactivado.
+
+On iPhone, you see one day at a time.
+En el iPhone ves un día cada vez.
+
+The Calendar on iPhone, showing one day with all-day tasks at the top
+El Calendario en el iPhone, con un día y las tareas de todo el día arriba
+
+Urgent is for what can't wait. Important is for what matters most. A task can be either one, or both.
+Urgente es lo que no puede esperar. Importante es lo que más importa. Una tarea puede ser una cosa, la otra o ambas.
+
+Mark a task
+Marca una tarea
+
+Open the task.
+Abre la tarea.
+
+Choose <b>Urgent</b>, <b>Important</b>, or both. Choose it again to turn it off.
+Elige <b>Urgente</b>, <b>Importante</b> o ambos. Vuelve a elegirlo para desactivarlo.
+
+You can also mark a new task while you're adding it. On Mac, select a task and press <kbd>⌘L</kbd> for Important.
+También puedes marcar una tarea nueva mientras la añades. En el Mac, selecciona una tarea y pulsa <kbd>⌘L</kbd> para Importante.
+
+In your lists, a red alarm clock means Urgent and a red flag means Important.
+En tus listas, un despertador rojo significa Urgente y una bandera roja, Importante.
+
+See them all in one place
+Míralas todas en un solo lugar
+
+Open <b>Urgent / Important</b> from the home screen on iPhone, or the sidebar on iPad and Mac. It has three groups: Urgent &amp; important, Urgent, and Important. Inside each one, tasks are sorted by category.
+Abre <b>Urgente / Importante</b> desde la pantalla de inicio de la app en el iPhone, o desde la barra lateral en iPad y Mac. Tiene tres grupos: Urgente e importante, Urgente e Importante. Dentro de cada uno, las tareas se ordenan por categoría.
+
+The Urgent / Important list on Mac, with the three groups in two columns
+La lista Urgente / Importante en el Mac, con los tres grupos en dos columnas
+
+On Mac, the groups sit side by side.
+En el Mac, los grupos aparecen uno al lado del otro.
+
+Prefer a single flag?
+¿Prefieres una sola bandera?
+
+Go to <b>Settings › General › Task priorities</b> and choose <b>Classic</b>. You get one flag, and the Today / Tomorrow and Flagged tiles come back to the home screen.
+Ve a <b>Ajustes › General › Prioridades de las tareas</b> y elige <b>Clásico</b>. Tendrás una sola bandera, y los mosaicos Hoy / Mañana y Prioritarias vuelven a la pantalla de inicio de la app.
+
+If you used flags before version 1.1.13, your flagged tasks are now Important.
+Si usabas banderas antes de la versión 1.1.13, esas tareas ahora son Importantes.
+
+If red is hard to tell apart, turn on <b>Color-blind friendly</b> and pick blue or gray. It's in Settings › General on iPhone and iPad, and Settings › Appearance on Mac.
+Si te cuesta distinguir el rojo, activa <b>Apto para daltónicos</b> y elige azul o gris. Está en Ajustes › General en iPhone y iPad, y en Ajustes › Apariencia en el Mac.
+
+Tasks that are both come first.
+Las que son ambas cosas aparecen primero.
+
+The Urgent / Important list on iPhone, with Urgent and important tasks at the top
+La lista Urgente / Importante en el iPhone, con las tareas urgentes e importantes arriba
+
+The buttons are at the top of every task.
+Los botones están en la parte superior de cada tarea.
+
+A task on iPhone, with Urgent and Important buttons under its name
+Una tarea en el iPhone, con los botones Urgente e Importante debajo del nombre
+
+Tap the mic in Busy B and say your task, or ask Siri to add it without opening the app.
+Toca el micrófono en Busy B y di tu tarea, o pide a Siri que la añada sin abrir la app.
+
+Use the mic
+Usa el micrófono
+
+Tap the mic in the <b>Add a task</b> bar.
+Toca el micrófono en la barra <b>Añadir una tarea</b>.
+
+Say your task, like "Call the dentist tomorrow".
+Di tu tarea, por ejemplo «Llamar al dentista mañana».
+
+Pause when you're done, or tap <b>Done</b>. The task is saved straight away.
+Haz una pausa cuando termines, o toca <b>Hecho</b>. La tarea se guarda al momento.
+
+Look at the message that appears. Tap it to change the task, or tap <b>Undo</b>. On Mac, the task opens at the side instead.
+Mira el mensaje que aparece. Tócalo para cambiar la tarea, o toca <b>Deshacer</b>. En el Mac, la tarea se abre a un lado.
+
+The mic is part of Busy B Pro, and needs iOS 26, iPadOS 26 or macOS 26. The first time, your device asks for the microphone.
+El micrófono forma parte de Busy B Pro y necesita iOS 26, iPadOS 26 o macOS 26. La primera vez, tu dispositivo pide permiso para usar el micrófono.
+
+Say where it goes
+Di adónde va
+
+End with the category, like "Buy oat milk <b>to the Groceries list</b>". If you don't name one, it goes to your Running list. This works in English for now.
+Termina con la categoría, por ejemplo «Buy oat milk <b>to the Groceries list</b>». Si no dices ninguna, va a tu Lista general. De momento solo funciona en inglés.
+
+If you're already inside a category when you tap the mic, the task stays in that category.
+Si ya estás dentro de una categoría cuando tocas el micrófono, la tarea se queda en esa categoría.
+
+Dates and details
+Fechas y detalles
+
+On devices with Apple Intelligence, Busy B fills in the day, the repeat and other details from what you said, and tidies the title. Without it, your words become the title and you add the rest.
+En los dispositivos con Apple Intelligence, Busy B rellena el día, la repetición y otros detalles a partir de lo que has dicho, y arregla el título. Sin Apple Intelligence, tus palabras son el título y tú añades el resto.
+
+The mic sets the day but not a time. To add a time, tap the message after the task is saved.
+El micrófono pone el día, pero no la hora. Para añadir una hora, toca el mensaje cuando la tarea esté guardada.
+
+Want to check each task first? On iPhone and iPad, turn on <b>Review voice tasks before adding</b> in Settings › Busy B Intelligence.
+¿Quieres revisar cada tarea antes? En iPhone y iPad, activa <b>Revisar las tareas dictadas antes de añadirlas</b> en Ajustes › Busy B Intelligence.
+
+Ask Siri
+Pídeselo a Siri
+
+Siri is free, and works on iPhone and iPad. Always say "Busy B" so Siri knows which app you mean.
+Siri es gratis y funciona en iPhone y iPad. Di siempre «Busy B» para que Siri sepa a qué app te refieres.
+
+iOS 27 or later
+iOS 27 o posterior
+
+Say it all at once: "Add pick up dry cleaning tomorrow to my Household list in Busy B".
+Dilo todo de una vez: «Añade recoger la tintorería mañana a Casa en Busy B».
+
+Earlier versions
+Versiones anteriores
+
+Say "Add a task to Busy B". Siri then asks what to add.
+Di «Añade una tarea en Busy B». Siri te pregunta después qué añadir.
+
+Finish a task
+Completar una tarea
+
+"Complete a task in Busy B".
+«Completa una tarea en Busy B».
+
+See your day
+Ver tu día
+
+"Show today in Busy B".
+«Muestra hoy en Busy B».
+
+If the mic doesn't work
+Si el micrófono no funciona
+
+<b>There's a lock on it.</b> The mic needs Busy B Pro.
+<b>Tiene un candado.</b> El micrófono necesita Busy B Pro.
+
+<b>There's no mic.</b> Your device needs version 26 or later. If you have Pro, also check that Settings › Busy B Intelligence is on.
+<b>No hay micrófono.</b> Tu dispositivo necesita la versión 26 o posterior. Si tienes Pro, comprueba también que Ajustes › Busy B Intelligence esté activado.
+
+<b>"Microphone is off."</b> Choose <b>Open Settings</b> and allow the microphone for Busy B.
+<b>«El micrófono está desactivado».</b> Elige <b>Abrir Ajustes</b> y permite el micrófono para Busy B.
+
+<b>"Not in your language yet."</b> Use the mic on your keyboard to dictate instead.
+<b>«Aún no está en tu idioma».</b> Usa el micrófono del teclado para dictar.
+
+Typing on a Mac?
+¿Escribes en un Mac?
+
+Press <kbd>⌃⌥Space</kbd> in any app to open Quick Entry. Type something like "Fix freezer tomorrow #household", then press Return. Busy B needs to be running.
+Pulsa <kbd>⌃⌥Espacio</kbd> en cualquier app para abrir Entrada rápida. Escribe algo como «Arreglar el congelador mañana #casa» y pulsa Retorno. Busy B tiene que estar abierto.
+
+Quick Entry on Mac, with a task and a category being typed
+Entrada rápida en el Mac, con una tarea y una categoría a medio escribir
+
+Type # to choose a category.
+Escribe # para elegir una categoría.
+
+The mic is at the end of the Add a task bar.
+El micrófono está al final de la barra Añadir una tarea.
+
+The Running list on iPhone, with the mic at the end of the Add a task bar
+La Lista general en el iPhone, con el micrófono al final de la barra Añadir una tarea
+
+Give a task a date and Busy B reminds you that day. Add a time and it reminds you right then.
+Pon fecha a una tarea y Busy B te avisa ese día. Añade una hora y te avisa justo entonces.
+
+When you'll be reminded
+Cuándo recibirás el aviso
+
+Date and time
+Fecha y hora
+
+At that time.
+A esa hora.
+
+Date only
+Solo fecha
+
+At 7:30 in the morning on that day.
+A las 7:30 de ese día.
+
+Set to today, after 7:30
+Puesta para hoy después de las 7:30
+
+At 5 in the afternoon. If it's already past 5, about an hour later.
+A las 17:00. Si ya son más de las 17:00, alrededor de una hora después.
+
+No date
+Sin fecha
+
+No reminder.
+Sin aviso.
+
+Get reminded earlier
+Recibe el aviso antes
+
+Open the task and turn on <b>Date</b>. Turn on <b>Time</b> too if it has one.
+Abre la tarea y activa <b>Fecha</b>. Activa también <b>Hora</b> si la tiene.
+
+Choose <b>Early reminder</b>, then how long before, from 5 minutes to 1 month.
+Elige <b>Aviso previo</b> y cuánto tiempo antes, de 5 minutos a 1 mes.
+
+You still get the usual reminder as well. The choices in minutes and hours need a time.
+También recibes el aviso habitual. Las opciones en minutos y horas necesitan una hora.
+
+Choose what you hear about
+Elige qué avisos recibes
+
+These are in Settings › Notifications.
+Están en Ajustes › Notificaciones.
+
+<b>Due reminders</b> are the ones for your tasks.
+<b>Recordatorios de vencimiento</b> son los de tus tareas.
+
+<b>Daily briefing</b> sums up your day each morning. It's part of Busy B Pro. With it on, you can change <b>Briefing time</b>, which also moves the 7:30 reminders.
+<b>Resumen del día</b> resume tu día cada mañana. Forma parte de Busy B Pro. Cuando está activado, puedes cambiar la <b>Hora del resumen</b>, que también mueve los avisos de las 7:30.
+
+<b>Sound</b> turns the sound on or off.
+<b>Sonido</b> activa o desactiva el sonido.
+
+With Pro, you can also turn on <b>Weekly catch-up</b> in Settings › Busy B Intelligence. It comes on Sundays at 6 in the evening.
+Con Pro también puedes activar <b>Repaso semanal</b> en Ajustes › Busy B Intelligence. Llega los domingos a las 18:00.
+
+If you're not getting reminders
+Si no recibes avisos
+
+Check that the task has a date and isn't done.
+Comprueba que la tarea tenga fecha y no esté completada.
+
+In Busy B, check that <b>Due reminders</b> is on.
+En Busy B, comprueba que <b>Recordatorios de vencimiento</b> esté activado.
+
+Check that your device allows them. On iPhone and iPad, open the Settings app › Notifications › Busy B. On Mac, open System Settings › Notifications.
+Comprueba que tu dispositivo los permita. En iPhone y iPad, abre la app Ajustes › Notificaciones › Busy B. En el Mac, abre Ajustes del Sistema › Notificaciones.
+
+Check that a Focus, like Do Not Disturb, isn't holding them back.
+Comprueba que un modo de concentración, como No molestar, no los esté reteniendo.
+
+Open Busy B on that device. This sets its reminders again.
+Abre Busy B en ese dispositivo. Así vuelve a programar sus avisos.
+
+<b>Each device has its own reminders.</b> Turning them off on your Mac doesn't turn them off on your iPhone.
+<b>Cada dispositivo tiene sus propios avisos.</b> Desactivarlos en el Mac no los desactiva en el iPhone.
+
+<b>Added a task on another device?</b> Open Busy B on this one so it can set the reminder.
+<b>¿Has añadido una tarea en otro dispositivo?</b> Abre Busy B en este para que pueda programar el aviso.
+
+<b>Lots of dated tasks?</b> Apple lets an app line up 64 notifications at a time, so Busy B sets the soonest ones first. Opening the app now and then keeps them coming.
+<b>¿Muchas tareas con fecha?</b> Apple permite a cada app 64 notificaciones programadas a la vez, así que Busy B programa primero las más próximas. Abre la app de vez en cuando para que sigan llegando.
+
+Due reminders is the switch that matters most.
+Recordatorios de vencimiento es el ajuste más importante.
+
+Notification settings on iPhone, with switches for Due reminders, Daily briefing and Sound
+Los ajustes de notificaciones en el iPhone, con Recordatorios de vencimiento, Resumen del día y Sonido
+
+Your tasks sync through iCloud on their own. There's no account to make and nothing to turn on in Busy B.
+Tus tareas se sincronizan solas con iCloud. No hay que crear ninguna cuenta ni activar nada en Busy B.
+
+If your devices don't match
+Si tus dispositivos no coinciden
+
+Check that both devices use the <b>same Apple Account</b>. You'll find it at the top of the Settings app.
+Comprueba que los dos dispositivos usen la <b>misma cuenta de Apple</b>. Está en la parte superior de la app Ajustes.
+
+Check that <b>iCloud Drive</b> is on, and that Busy B is allowed to use iCloud. Both are in Settings › your name › iCloud.
+Comprueba que <b>iCloud Drive</b> esté activado y que Busy B pueda usar iCloud. Ambas cosas están en Ajustes › tu nombre › iCloud.
+
+Check that you're online, and that your iCloud storage isn't full.
+Comprueba que tengas conexión y que tu almacenamiento de iCloud no esté lleno.
+
+Update Busy B on both devices.
+Actualiza Busy B en los dos dispositivos.
+
+Open Busy B on both devices and give it a few minutes. A new device can take longer the first time.
+Abre Busy B en los dos dispositivos y espera unos minutos. En un dispositivo nuevo, la primera vez puede tardar más.
+
+On Mac, Settings › Data in Busy B shows whether iCloud is signed in.
+En el Mac, Ajustes › Datos en Busy B muestra si iCloud tiene la sesión iniciada.
+
+Still not matching? Please don't delete the app yet. Tasks that haven't reached iCloud are only on that device. <a href="mailto:support@busybplanner.com">Email us</a> first.
+¿Siguen sin coincidir? No elimines la app todavía. Las tareas que no han llegado a iCloud solo están en ese dispositivo. <a href="mailto:support@busybplanner.com">Escríbenos</a> primero.
+
+Get a deleted task back
+Recupera una tarea eliminada
+
+If you just deleted it, tap <b>Undo</b>. After that:
+Si acabas de eliminarla, toca <b>Deshacer</b>. Más tarde:
+
+<b>iPhone and iPad:</b> open Settings › Data › <b>Recently Deleted</b> and swipe the task right to restore it.
+<b>iPhone y iPad:</b> abre Ajustes › Datos › <b>Papelera</b> y desliza la tarea a la derecha para restaurarla.
+
+<b>Mac:</b> choose <b>Recently Deleted</b> at the bottom of the sidebar, or press <kbd>⇧⌘D</kbd>. Then choose <b>Restore</b>.
+<b>Mac:</b> elige <b>Papelera</b> en la parte inferior de la barra lateral o pulsa <kbd>⇧⌘D</kbd>. Después elige <b>Restaurar</b>.
+
+Tasks stay there until you empty it. If you delete a category, its tasks aren't deleted. They move to your Running list.
+Las tareas se quedan ahí hasta que la vacías. Si eliminas una categoría, sus tareas no se eliminan. Van a tu Lista general.
+
+<b>Clear completed</b> is different. It deletes every finished task for good, and they don't go to Recently Deleted.
+<b>Borrar completadas</b> es distinto. Elimina para siempre todas las tareas terminadas, sin pasar por la Papelera.
+
+Pro isn't showing
+Pro no aparece
+
+One purchase covers your iPhone, iPad and Mac. If a device doesn't show it, choose <b>Restore purchases</b>. It's in Settings › Busy B Pro on iPhone and iPad, and Settings › Data on Mac. Use the Apple Account you bought it with.
+Una sola compra vale para iPhone, iPad y Mac. Si un dispositivo no la muestra, elige <b>Restaurar compras</b>. Está en Ajustes › Busy B Pro en iPhone y iPad, y en Ajustes › Datos en el Mac. Usa la cuenta de Apple con la que compraste.
+
+You can keep working offline. Your changes sync when you're back online.
+Puedes seguir sin conexión. Tus cambios se sincronizan cuando vuelves a estar en línea.
+
+Your theme and notification settings are separate on each device.
+El tema y los ajustes de notificaciones son independientes en cada dispositivo.
+
+Busy B for Android is a separate app. It doesn't sync with iPhone, iPad or Mac.
+Busy B para Android es una app aparte. No se sincroniza con iPhone, iPad ni Mac.
+
+Contact us
+Contacta con nosotros
+
+Email <a href="mailto:support@busybplanner.com">support@busybplanner.com</a>. On iPhone and iPad, <b>Contact Support</b> in Settings adds your app version for you. We usually reply within a day or two.
+Escribe a <a href="mailto:support@busybplanner.com">support@busybplanner.com</a>. En iPhone y iPad, <b>Contactar con soporte</b> en Ajustes añade la versión de la app por ti. Solemos responder en uno o dos días.
+
+Recently Deleted is in Settings, under Data.
+La Papelera está en Ajustes, dentro de Datos.
+
+The Data section of Settings on iPhone, with Recently Deleted and Clear completed
+La sección Datos de Ajustes en el iPhone, con Papelera y Borrar completadas
+
+How to import from Reminders
+Cómo importar desde Recordatorios
+
+Bring your Reminders in
+Trae tus recordatorios
+
+Turn your Apple Reminders into tasks, with their dates, times and repeats. Choose which lists to bring, and each one can become a category.
+Convierte tus recordatorios de Apple en tareas, con sus fechas, horas y repeticiones. Elige qué listas traer; cada una puede convertirse en una categoría.
+
+<b>You decide where voice tasks go.</b> Say "to the Groceries list" and the task is filed there. <a href="{help}/add-tasks-by-voice/">Add tasks by voice</a>
+<b>Tú decides adónde van las tareas por voz.</b> Di «to the Groceries list» y la tarea se guarda en esa categoría (de momento, en inglés). <a href="{help}/add-tasks-by-voice/">Añadir tareas con la voz</a>
+
+<b>Busy B speaks Turkish.</b> It follows your device language.
+<b>Busy B habla turco.</b> La app sigue el idioma de tu dispositivo.
+
+The Import from Reminders screen on iPhone
+La pantalla Importar desde Recordatorios en el iPhone
+
+December 18, 2026
+18 de diciembre de 2026
+
+How to use the Calendar
+Cómo usar el Calendario
+
+Your day, hour by hour
+Tu día, hora a hora
+
+Tap Calendar to see your tasks at their times. Turn your iPhone sideways for the week, and drag a task to move it. On iPad and Mac, Calendar replaces Week view.
+Toca Calendario para ver tus tareas a su hora. Gira el iPhone en horizontal para ver la semana y arrastra una tarea para moverla. En iPad y Mac, Calendario sustituye a la vista Semana.
+
+<b>Urgent and Important.</b> Mark a task as either one, or both, and see them all in one place. <a href="{help}/urgent-and-important/">How it works</a>
+<b>Urgente e Importante.</b> Marca una tarea con uno de los dos o con ambos, y míralas todas en un solo lugar. <a href="{help}/urgent-and-important/">Cómo funciona</a>
+
+<b>Import from Calendar is now free.</b> Bring your appointments in as tasks. <a href="{help}/import-from-calendar/">How to import</a>
+<b>Importar desde Calendario ahora es gratis.</b> Trae tus citas como tareas. <a href="{help}/import-from-calendar/">Cómo importar</a>
+
+<b>Color-blind friendly.</b> Swap red highlights for blue or gray.
+<b>Apto para daltónicos.</b> Cambia el rojo por azul o gris.
+
+<b>Your week, your way.</b> Start it on Sunday or Monday, and pick the hour the Calendar opens at.
+<b>Tu semana, a tu manera.</b> Empiézala en domingo o en lunes, y elige a qué hora se abre el Calendario.
+
+<b>A sidebar that suits you.</b> On iPad and Mac, choose which smart lists show.
+<b>Una barra lateral a tu medida.</b> En iPad y Mac, elige qué listas inteligentes se muestran.
+
+The Calendar on iPhone, showing one day
+El Calendario en el iPhone, con un día
+
+November 25, 2026
+25 de noviembre de 2026
+
+How to import from Calendar
+Cómo importar desde Calendario
+
+Bring your appointments in as tasks in one go, with their dates, times and repeats. This started as a Pro feature, and has been free since 1.1.13.
+Trae todas tus citas de una vez como tareas, con sus fechas, horas y repeticiones. Empezó como función de Pro y es gratis desde la versión 1.1.13.
+
+<b>More photos.</b> Add up to 10 to a task, or make one task from several photos.
+<b>Más fotos.</b> Añade hasta 10 a una tarea, o crea una tarea a partir de varias fotos.
+
+<b>End times.</b> Give a task a start and an end, like 2:00 to 3:00 PM.
+<b>Horas de fin.</b> Pon inicio y fin a una tarea, por ejemplo de 14:00 a 15:00.
+
+<b>Easier to read.</b> Try High contrast text, Light or Dark, and a text size that can follow your device.
+<b>Más fácil de leer.</b> Prueba Texto de alto contraste, el modo claro u oscuro y un tamaño de texto que puede seguir el de tu dispositivo.
+
+<b>Three more themes on iPhone and iPad.</b> Almanac, Graphite and Slate have simple line icons.
+<b>Tres temas más en iPhone y iPad.</b> Almanac, Graphite y Slate tienen iconos de línea sencillos.
+
+The Import from Calendar screen on iPhone
+La pantalla Importar desde Calendario en el iPhone
+
+November 18, 2026
+18 de noviembre de 2026
+
+Photos on tasks
+Fotos en las tareas
+
+Attach a picture from your library or camera. It syncs to your iPhone, iPad and Mac.
+Adjunta una imagen de tu fototeca o de la cámara. Se sincroniza con tu iPhone, iPad y Mac.
+
+<b>Share or print any list.</b> Open a list's menu to send it, or print a checklist with tick boxes.
+<b>Comparte o imprime cualquier lista.</b> Abre el menú de una lista para enviarla, o imprímela con casillas para marcar.
+
+<b>A calmer home screen.</b> The Today card now starts closed. You can change that in Settings.
+<b>Una pantalla de inicio más tranquila.</b> La tarjeta Hoy ahora empieza cerrada. Puedes cambiarlo en Ajustes.
+
+November 4, 2026
+4 de noviembre de 2026
+
+New features and improvements in Busy B for iPhone, iPad and Mac.
+Funciones nuevas y mejoras de Busy B para iPhone, iPad y Mac.
+
+What's new in Busy B
+Novedades de Busy B
+
+The latest on iPhone, iPad and Mac. To get it, update Busy B in the App Store.
+Lo último en iPhone, iPad y Mac. Para tenerlo, actualiza Busy B en el App Store.
+
+The pictures show Busy B in English.
+Las imágenes muestran Busy B en inglés.
+
+Looking for how something works? Try the <a href="help/">Help guides</a>, or see <a href="whats-new/">what's new</a> in the latest version.
+¿Quieres saber cómo funciona algo? Consulta las <a href="help/">guías de ayuda</a> o mira <a href="whats-new/">las novedades</a> de la última versión.
+
+Get started with Busy B, and fix common problems on iPhone, iPad and Mac.
+Primeros pasos con Busy B y solución de problemas comunes en iPhone, iPad y Mac.
+
+The basics, and what to try when something isn't working.
+Lo básico, y qué probar cuando algo no funciona.
+
+The basics
+Lo básico
+
+<b>Add a task.</b> Type it in the <b>Add a task</b> bar. It goes to your Running list until you give it a category.
+<b>Añade una tarea.</b> Escríbela en la barra <b>Añadir una tarea</b>. Se queda en tu Lista general hasta que le pongas una categoría.
+
+<b>Give it a date.</b> Open the task and turn on <b>Date</b>. Busy B reminds you that day.
+<b>Ponle fecha.</b> Abre la tarea y activa <b>Fecha</b>. Busy B te avisa ese día.
+
+<b>Sort it later.</b> Make categories like Groceries or Work, and move tasks into them when you have a minute.
+<b>Ordénala después.</b> Crea categorías como Compras o Trabajo y mueve ahí tus tareas cuando tengas un minuto.
+
+New here, or something isn't working? Try the <a href="help/">Help page</a>.
+¿Acabas de empezar, o algo no funciona? Consulta la <a href="help/">página de ayuda</a>.
+
+Import from Calendar
+Importar desde Calendario
