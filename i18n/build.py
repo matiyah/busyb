@@ -26,8 +26,12 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "i18n"), str(ROOT / "pages")]
 import en  # noqa: E402
 import support_tr  # noqa: E402
-import tr  # noqa: E402  (pages/tr)
-from content import STAGE  # noqa: E402  (pages/content.py)
+try:
+    import tr  # noqa: E402  (pages/tr)
+    from content import STAGE  # noqa: E402  (pages/content.py)
+except ModuleNotFoundError:
+    sys.exit("The Help page sources (pages/) are kept off main, because main is the public site. "
+             "Build from the claude/help-and-whats-new branch.")
 
 SITE = "https://busybplanner.com"
 
