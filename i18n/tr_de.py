@@ -5,7 +5,7 @@ T = [
 "To-do-Liste und Planer für iPhone, iPad und Mac",
 "Die Liste, die mit <em>allem</em> mithält, was du im Kopf hast.",
 "Eine warme, visuelle To-do-App für alle, die den Alltag jonglieren. Halte alles fest, sobald es dir einfällt, und sortiere es ein, wenn du so weit bist.",
-"<b>7 Tage kostenlos testen auf iPhone und iPad.</b><br>Auf dem Mac kostenlos laden. Kein Konto, keine Anmeldung.",
+"<b>Kostenlos testen auf iPhone und iPad.</b><br>Auf dem Mac kostenlos laden. Kein Konto, keine Anmeldung.",
 "Laden im App Store",
 "Eine Liste, jeder Bildschirm",
 "Busy B auf Mac, iPad und iPhone: drei Bildschirme mit derselben Liste, per iCloud synchron gehalten.",

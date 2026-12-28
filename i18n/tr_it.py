@@ -5,7 +5,7 @@ T = [
 "Lista di attività e planner per iPhone, iPad e Mac",
 "La lista che sta al passo con <em>tutto</em> ciò che hai in mano.",
 "Un'app di attività calda e visiva per chi destreggia la vita di tutti i giorni. Annota tutto nel momento in cui ti viene in mente, poi smistalo quando vuoi.",
-"<b>7 giorni di prova gratuita su iPhone e iPad.</b><br>Download gratuito su Mac. Nessun account, nessuna registrazione.",
+"<b>Prova gratuita su iPhone e iPad.</b><br>Download gratuito su Mac. Nessun account, nessuna registrazione.",
 "Scarica dall'App Store",
 "Una lista, ogni schermo",
 "Busy B su Mac, iPad e iPhone: tre schermi con la stessa lista, sincronizzati da iCloud.",

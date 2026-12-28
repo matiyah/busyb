@@ -5,7 +5,7 @@ T = [
 "Takenlijst en planner voor iPhone, iPad en Mac",
 "De lijst die <em>alles</em> bijhoudt wat je aan het jongleren bent.",
 "Een warme, visuele takenapp voor mensen die het dagelijks leven jongleren. Noteer alles op het moment dat het in je opkomt en sorteer het wanneer je er klaar voor bent.",
-"<b>7 dagen gratis proberen op iPhone en iPad.</b><br>Gratis te downloaden op de Mac. Geen account, geen aanmelding.",
+"<b>Gratis proberen op iPhone en iPad.</b><br>Gratis te downloaden op de Mac. Geen account, geen aanmelding.",
 "Download in de App Store",
 "Eén lijst, elk scherm",
 "Busy B op Mac, iPad en iPhone: drie schermen met dezelfde lijst, gesynchroniseerd via iCloud.",
