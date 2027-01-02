@@ -5,7 +5,7 @@ T = [
 "Liste de tâches et planificateur pour iPhone, iPad et Mac",
 "La liste qui suit le rythme de <em>tout</em> ce que tu portes.",
 "Une appli de tâches chaleureuse et visuelle pour celles et ceux qui jonglent avec le quotidien. Note tout dès que ça te traverse l'esprit, classe-le quand tu veux.",
-"<b>7 jours d'essai gratuit sur iPhone et iPad.</b><br>Téléchargement gratuit sur Mac. Pas de compte, pas d'inscription.",
+"<b>Essai gratuit sur iPhone et iPad.</b><br>Téléchargement gratuit sur Mac. Pas de compte, pas d'inscription.",
 "Télécharger dans l'App Store",
 "Une seule liste, sur tous les écrans",
 "Busy B sur Mac, iPad et iPhone : trois écrans qui montrent la même liste, synchronisés par iCloud.",

@@ -5,7 +5,7 @@ T = [
 "Lista de tarefas e planejador para iPhone, iPad e Mac",
 "A lista que acompanha <em>tudo</em> o que você está carregando.",
 "Um app de tarefas acolhedor e visual para quem faz malabarismo com o dia a dia. Anote tudo no instante em que vier à cabeça e organize quando quiser.",
-"<b>7 dias de teste grátis no iPhone e iPad.</b><br>Download grátis no Mac. Sem conta, sem cadastro.",
+"<b>Teste grátis no iPhone e iPad.</b><br>Download grátis no Mac. Sem conta, sem cadastro.",
 "Baixar na App Store",
 "Uma lista, todas as telas",
 "O Busy B no Mac, iPad e iPhone: três telas com a mesma lista, sincronizadas pelo iCloud.",

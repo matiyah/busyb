@@ -6,7 +6,7 @@ EN = [
 "Todo list &amp; planner for iPhone, iPad, and Mac",
 "The list that keeps up with <em>everything</em> you're holding.",
 "A warm, visual to-do app for people juggling everyday life. Brain-dump anything the moment it hits you, then file it when you're ready.",
-"<b>7-day free trial on iPhone and iPad.</b><br>Free to download on Mac. No account, no sign-up.",
+"<b>Free trial on iPhone and iPad.</b><br>Free to download on Mac. No account, no sign-up.",
 "Download on the App Store",
 "One list, every screen",
 "Busy B on Mac, iPad and iPhone: three screens showing the same list, kept in sync by iCloud.",
